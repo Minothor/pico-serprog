@@ -19,7 +19,7 @@
 
 #define SPI_IF      spi1        // Which PL022 to use
 #define SPI_BAUD    10000000    // Default baudrate (4 MHz - SPI default)
-#define SPI_CS      9
+#define SPI_CS      13
 #define SPI_MISO    12
 #define SPI_MOSI    11
 #define SPI_SCK     10
